@@ -1,4 +1,4 @@
-# ME-401# Spatial Layout and Wake Interaction Optimization for a Utility-Scale Wind Farm Concept
+# ME 401 Spatial Layout and Wake Interaction Optimization for a Utility-Scale Wind Farm Concept
 
 **Course:** ME 401: Engineering Systems and Applications (Boise State University)  
 **Author:** Angelica Carhuas
